@@ -28,7 +28,9 @@ put it out. Alt-click a candlestick or candelabrum to take a candle out of it.
 
 Oil fixtures are filled from an open container of lard, fat oil, olive oil or
 another plant oil. Most bronze and clay lamps also take kerosene. A rushlight is
-fatted with lard, fat oil or plant oil. Pour the oil in, light the lamp, and it burns until the oil runs out.
+fatted with lard, fat oil or plant oil. Its grass cuttings come from cutting
+grass with a sharp knife or flint; the cut ground grows grass again in spring
+unless a floor, road, roof or building is put over it. Pour the oil in, light the lamp, and it burns until the oil runs out.
 
 ## Kerosene and gas
 
