@@ -1,5 +1,7 @@
 # Wiki agent policy
 
+This repository is retired: the wiki moved to the `wiki/` folder of Civ13/Civ13. Make every wiki change there (its `civ13-wiki-guides` skill); only the redirect pages in `redirect/` are maintained here.
+
 Before adding or updating player-facing entries, follow the [player documentation policy](CONTRIBUTING.md#player-documentation-policy). It applies to text, recipes, tables, diagrams, images, captions and generated content.
 
 Document only features currently available to players on the relevant public game server. Verify availability separately from source review: a merge, passing CI, local test or published API reference does not prove a feature is deployed or enabled. Hold unverified or upcoming entries outside the published wiki until availability is confirmed.

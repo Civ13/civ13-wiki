@@ -1,5 +1,13 @@
 # Civ13 Wiki
 
+> **This repository has moved.** The Civ13 wiki now lives in the
+> [`wiki/` folder of Civ13/Civ13](https://github.com/Civ13/Civ13/tree/master/wiki), with this
+> repository's history, and is published at https://civ13.github.io/Civ13/wiki/. Open pull
+> requests and issues there. The old address redirects to the new one
+> (`redirect/`, `.github/workflows/redirect.yml`); the large map renders and videos stay on
+> this repository's `assets` release.
+
+
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/civ13/civ13-wiki.svg?style=flat)
 ![GitHub repo size](https://img.shields.io/github/repo-size/civ13/civ13-wiki.svg?style=flat)
 
