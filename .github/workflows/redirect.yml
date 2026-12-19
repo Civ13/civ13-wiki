@@ -1,0 +1,45 @@
+name: Redirect to the new wiki address
+
+# The wiki moved into the wiki/ folder of Civ13/Civ13 and is published at
+# https://civ13.github.io/Civ13/wiki/. This publishes small redirect pages at the
+# old https://civ13.github.io/civ13-wiki/ address so old links keep working.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build redirect pages
+        run: python3 redirect/build.py --out redirect-site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./redirect-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
