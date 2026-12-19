@@ -216,6 +216,7 @@ Left alone, your mood drifts toward a resting level. With nothing going for you 
 | Being filthy, or having fleas | Lowers it |
 | Being sick, or in lasting pain | Lowers it |
 | Going hungry or thirsty | Lowers it a lot |
+| Having unmet needs: your **[focus](guides/Guide_to_Needs_and_Focus.md)** is below 100% | Lowers it |
 
 A bed, a varied diet, regular washing and dry clothes together are enough to rest in a good mood. Being only a bit dirty neither helps nor hurts. A home with a roof, an animal and some art on the walls takes it near the top, and a fine or splendid home takes it a little higher still.
 
